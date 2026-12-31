@@ -6,7 +6,12 @@
 
 ## Dashboard
 
+<details>
+<summary>View Excel dashboard</summary>
+
 ![Excel dashboard](images/dashboard.png)
+
+</details>
 
 The Excel dashboard is in [`dashboard/Logistics_Delivery_Dashboard.xlsx`](dashboard/Logistics_Delivery_Dashboard.xlsx).
 
@@ -48,23 +53,48 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle): about 100K orders from 2016 
 
 **On-time delivery rate by month**
 
+<details>
+<summary>View Monthly on-time rate</summary>
+
 ![Monthly on-time rate](images/02_monthly_on_time_rate.png)
+
+</details>
 
 **10 lowest on-time rates by state**
 
+<details>
+<summary>View Worst states</summary>
+
 ![Worst states](images/03_worst_states_on_time.png)
+
+</details>
 
 **Where the time goes: average days per stage**
 
+<details>
+<summary>View Stage breakdown</summary>
+
 ![Stage breakdown](images/04_stage_breakdown.png)
+
+</details>
 
 **Late deliveries: lower scores, far more negative reviews**
 
+<details>
+<summary>View Review score impact</summary>
+
 ![Review score impact](images/05_review_score_impact.png)
+
+</details>
 
 **Review score vs delivery outcome**
 
+<details>
+<summary>View Review combo chart</summary>
+
 ![Review combo chart](images/review_combo.png)
+
+</details>
 
 ## Recommendations
 
