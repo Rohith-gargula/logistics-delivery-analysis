@@ -1,5 +1,8 @@
 # Logistics Delivery Performance Analysis
 
+![Logistics project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/Logistics-cover.svg)
+
+
 **Tools:** SQL (SQLite) · Python (pandas, matplotlib) · Excel
 
 **Business question:** Where and why do e-commerce orders arrive late, and how much does late delivery hurt customer satisfaction?
@@ -9,7 +12,12 @@
 <details>
 <summary>View Excel dashboard</summary>
 
+<details>
+<summary>Excel dashboard</summary>
+
 ![Excel dashboard](images/dashboard.png)
+
+</details>
 
 </details>
 
@@ -56,7 +64,12 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle): about 100K orders from 2016 
 <details>
 <summary>View Monthly on-time rate</summary>
 
+<details>
+<summary>Monthly on-time rate</summary>
+
 ![Monthly on-time rate](images/02_monthly_on_time_rate.png)
+
+</details>
 
 </details>
 
@@ -65,7 +78,12 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle): about 100K orders from 2016 
 <details>
 <summary>View Worst states</summary>
 
+<details>
+<summary>Worst states</summary>
+
 ![Worst states](images/03_worst_states_on_time.png)
+
+</details>
 
 </details>
 
@@ -74,7 +92,12 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle): about 100K orders from 2016 
 <details>
 <summary>View Stage breakdown</summary>
 
+<details>
+<summary>Stage breakdown</summary>
+
 ![Stage breakdown](images/04_stage_breakdown.png)
+
+</details>
 
 </details>
 
@@ -83,7 +106,12 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle): about 100K orders from 2016 
 <details>
 <summary>View Review score impact</summary>
 
+<details>
+<summary>Review score impact</summary>
+
 ![Review score impact](images/05_review_score_impact.png)
+
+</details>
 
 </details>
 
@@ -92,7 +120,12 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle): about 100K orders from 2016 
 <details>
 <summary>View Review combo chart</summary>
 
+<details>
+<summary>Review combo chart</summary>
+
 ![Review combo chart](images/review_combo.png)
+
+</details>
 
 </details>
 
